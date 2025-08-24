@@ -1,0 +1,10 @@
+{
+  "id": "com.medandro.lyrs.eggsong",
+  "name": "EggSong Lyrics",
+  "description": "LyricProvider of EggSong",
+  "author": "medAndro",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "manifestVersion": 1,
+  "main": "bundle.js"
+}
