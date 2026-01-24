@@ -18,6 +18,18 @@ API 제공자, 관계자 요청시 언제든지 해당 리포지토리는 언제
 
 ---
 
+## 샤잠 검색 보정 
+
+샤잠 API를 연동하여 가사 검색 성공률을 개선합니다. (일어 가사의 로마자 제목(예: `Kohaku`)도 원문(`琥珀`)으로 교정합니다.)
+
+## ⚙️ 설정 방법
+1. Lyrs 설정에서 [EggSong Lyrics] 플러그인의 [세부 설정]으로 이동합니다.
+2. **'샤잠 검색 보정 사용'** 스위치를 활성화하세요.
+- **수동 검색**: 검색어 앞에 `??`를 붙이면(예: `??강남스타일`) 모든 자동 보정을 끄고 직접 검색 합니다.
+<img width="694" height="121" alt="image" src="https://github.com/user-attachments/assets/190de355-282d-41f1-b397-0ed2b14c1b35" />
+
+---
+
 ## 스크린샷
 
 <img width="379" height="580" alt="Image" src="https://github.com/user-attachments/assets/f64ec040-b696-4820-bfb6-d40d08e02111" />
